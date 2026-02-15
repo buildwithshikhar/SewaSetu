@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+supabase
+python-multipart
+httpx
+passlib[bcrypt]
+python-jose[cryptography]
+email-validator
+boto3
